@@ -7,6 +7,6 @@
 // Icon overrides used when a message was posted with a custom icon.
 type MessageIcons struct {
     Emoji string `json:"emoji"`
-    Image string `json:"image_64"`
+    Image64 string `json:"image_64"`
 }
 

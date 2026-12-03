@@ -6,8 +6,8 @@
 
 // Icon image URLs of a bot profile in different sizes.
 type BotProfileIcons struct {
-    Image string `json:"image_36"`
-    Image string `json:"image_48"`
-    Image string `json:"image_72"`
+    Image36 string `json:"image_36"`
+    Image48 string `json:"image_48"`
+    Image72 string `json:"image_72"`
 }
 
